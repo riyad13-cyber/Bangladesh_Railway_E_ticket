@@ -1,0 +1,802 @@
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* header section edited here for nav bar fixation */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  padding: 0 80px;
+}
+
+body {
+  line-height: 1.6;
+  background-color: white;
+  color: black;
+  width: 85%;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+  position: relative;
+  padding: 20px 0;
+}
+
+.header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+/* header left section styling */
+.header_left {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+.header_left h1 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #e67e22;
+  line-height: 25px;
+}
+
+/* header right section styling */
+.header_right ul {
+  list-style-type: none;
+}
+.header_right li {
+  display: inline-block;
+  margin-left: 20px;
+}
+.header_right a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+/* hero section */
+.hero_section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: 100px;
+  column-gap: 50px;
+}
+/* hero left section */
+
+.form_section form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  justify-content: space-around;
+  align-items: cennter;
+  column-gap: 40px;
+  row-gap: 10px;
+  padding-top: 60px;
+}
+
+.form_gru label {
+  display: block;
+  text-align: left;
+  font-weight: 600;
+  font-size: 12px;
+  color: #2e2b2b;
+}
+
+.form_gru input,
+.form_gru select {
+  width: 100%;
+  padding: 5px 5px;
+}
+
+.form_gru option {
+  background-color: green;
+  color: white;
+}
+
+.search button {
+  width: 100%;
+  text-align: center;
+  padding: 10px 0;
+  border: none;
+  background-color: #717cd8;
+  border-radius: 3px;
+  margin-top: 20px;
+  color: whitesmoke;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s all ease;
+}
+.search button:hover {
+  background-color: #5765e6;
+}
+
+/* hero right section */
+.hero_right {
+  background-image: url(/media/hero.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 350px;
+  border-radius: 10px;
+  text-align: right;
+  padding: 15px 10px;
+  font-size: 14px;
+  color: #2e2b2b;
+}
+
+.logo img {
+  padding-top: 10px;
+  padding-right: 10px;
+  cursor: pointer;
+}
+.logo img:last-child {
+  padding-right: none;
+}
+
+/* feature section start here */
+
+.feature {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  column-gap: 180px;
+  margin-top: 100px;
+}
+
+.feature_item h3 {
+  margin: 10px 0;
+  font-size: 26px;
+}
+.feature_item p {
+  font-size: 14px;
+  color: #555;
+  line-height: 20px;
+}
+/* instructions section start here */
+
+.insturc {
+  display: grid;
+  grid-template-columns: 40% 60%;
+  column-gap: 30px;
+  margin: 100px 0;
+}
+
+.instruc_right_info h4 {
+  font-size: 30px;
+  margin-bottom: 10px;
+  color: green;
+}
+
+.instruc_right_info li {
+  list-style-type: none;
+  /* list-style-position: inside; */
+  margin-top: 15px;
+  color: green;
+}
+.instruc_right_info i {
+  margin-left: 10px;
+  color: green;
+  font-size: 26px;
+}
+
+.instruc_right_info table {
+  width: 100%;
+  border: 1px solid #473e3e;
+  border-collapse: collapse;
+  margin-top: 20px;
+  color: #05684f;
+}
+.instruc_right_info th,
+.instruc_right_info td {
+  border: 1px solid #473e3e;
+  padding: 8px 10px;
+  text-align: left;
+}
+.instruc_right_info th {
+  background-color: #05684f;
+  color: white;
+}
+
+/* adver section start here */
+
+.adever {
+  padding: 40px 0;
+  border-top: 1px solid #95a5a6;
+  border-bottom: 1px solid #95a5a6;
+  text-align: center;
+}
+
+.adever img {
+  margin-right: 20px;
+}
+
+/* caution section start here */
+
+.caution_info {
+  text-align: center;
+  font-size: 14px;
+  color: #333;
+  padding: 50px 0;
+  font-weight: 600;
+}
+
+/* footer section start here */
+
+.footer {
+  border-top: 3px solid green;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer_last {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 30px 0;
+}
+
+.terms {
+  font-size: 14px;
+}
+
+.terms a {
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 12px;
+  color: #028045;
+}
+
+.footer_info p {
+  text-align: center;
+  font-weight: 600;
+  color: #ca640b;
+}
+
+.footer_info span {
+  font-size: 12px;
+  text-align: center;
+}
+
+/* ================================================== LOGIN PAGE STARTING HERE  ================================================== */
+
+#login_body {
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.feature_img {
+  position: fixed;
+  bottom: -10px;
+  right: 0;
+}
+
+.login {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: none;
+  width: 300px; /* Adjust width as needed */
+  z-index: 99999999;
+}
+.login_info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login_info h2 {
+  padding-top: 10px;
+  color: #e67e22;
+  font-size: 26px;
+  text-align: center;
+}
+.login_info span {
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #555;
+}
+
+.form {
+  width: 100%;
+  margin-top: 30px;
+  padding: 30px 15px;
+  border-radius: 7px;
+  background-color: #e4eae8;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.form_heading {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #747d8c;
+}
+
+.first_info a {
+  font-size: 14px;
+  font-weight: 600;
+  color: #e67e22;
+  text-decoration: none;
+}
+
+.second_info a {
+  font-size: 14px;
+  color: #afabab;
+  text-decoration: none;
+}
+
+/* input field styling start from here */
+.input_field {
+  padding: 20px 0;
+  /* display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+     */
+}
+
+.input_field input {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 16px;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  outline: none;
+}
+.input_field input:last-child {
+  margin-bottom: 0;
+}
+
+/* input button styling here */
+
+.input_button button {
+  width: 100%;
+  padding: 10px 0;
+  border: none;
+  background-color: #717cd8;
+  border-radius: 3px;
+  /* margin-top: 10px; */
+  color: whitesmoke;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s all ease;
+}
+
+/* register info start from here */
+
+.resgister_info {
+  margin-top: 10px;
+  text-align: center;
+}
+.resgister_info span {
+  font-size: 12px;
+  color: rgb(158, 157, 157);
+  font-weight: 600;
+}
+.resgister_info p a {
+  font-size: 14px;
+  color: #10ac84;
+  font-weight: 600;
+}
+
+/* ============================================== LOGIN page CSS ENDING ============================================== */
+/* ===================================================================================================================== */
+/* ===================================================================================================================== */
+/* ===================================================================================================================== */
+/* ===================================================================================================================== */
+/* ===================================================================================================================== */
+
+/* ===================================== REGISTER PAGE CSS START HERE =============================================== */
+
+#register_body {
+  margin: 80px;
+}
+
+.register,
+.contact {
+  padding: 20px 0;
+  border-bottom: 1px solid #8395a7;
+  font-size: 26px;
+  text-align: left;
+  font-weight: 600;
+  color: #222f3e;
+}
+
+.register_info {
+  width: 400px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.verification {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+  align-items: center;
+}
+
+.verification .verify {
+  font-size: 26px;
+  font-weight: 600;
+  color: #384f69;
+  text-align: center;
+}
+
+.verification .enter_info {
+  font-size: 16px;
+  color: #384f69;
+  text-align: center;
+}
+
+.caustion {
+  margin-top: 40px;
+  padding: 16px 16px;
+  border-left: 3px solid #3867d6;
+  border-radius: 8px;
+  font-size: 14px;
+  width: 90%;
+  color: #384f69;
+}
+
+.main_form {
+  width: 90%;
+  margin-top: 10px;
+}
+.main_form input {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 16px;
+  border: 1px solid #8395a7;
+  border-radius: 4px;
+  font-size: 12px;
+  outline: none;
+}
+
+.captcha {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  column-gap: 30px;
+  border: 1px solid #8395a7;
+  padding: 16px;
+  border-radius: 4px;
+}
+
+.captcha input {
+  width: 30px;
+  height: 30px;
+}
+
+.btn,
+.submit_data {
+  width: 90%;
+  margin: 20px 0;
+}
+
+.btn button {
+  width: 100%;
+  padding: 10px 0;
+  border: none;
+  background-color: #717cd8;
+  border-radius: 3px;
+  /* margin-top: 10px; */
+  color: whitesmoke;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s all ease;
+}
+
+.plus_data {
+  text-align: center;
+  font-style: italic;
+  color: #384f69;
+}
+
+.submit_data button {
+  width: 100%;
+  padding: 10px 0;
+  border: none;
+  background-color: white;
+  border: 1px solid #009432;
+  border-radius: 3px;
+  /* margin-top: 10px; */
+  color: #009432;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s all ease;
+}
+
+.alreday {
+  text-align: center;
+  font-weight: 600;
+  color: #009432;
+  cursor: pointer;
+}
+
+/* ====================================== REGISTER PAGE CSS END HERE =========================================== */
+/* =============================================================================================================== */
+/* =============================================================================================================== 
+
+
+
+
+
+/* ============================================== INFORMATION PAGE CSS START HERE ================================== */
+/* =================================================================================================================== */
+/* =================================================================================================================== */
+
+#information_main {
+  margin: 80px 0;
+}
+
+.info_body {
+  display: grid;
+  grid-template-columns: 30% 70%;
+  column-gap: 30px;
+  align-items: start;
+  padding: 50px 0;
+}
+
+.info_body_left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  padding: 20px;
+  background-color: #f1f1fb;
+  border-radius: 10px;
+}
+
+.info_body_left h2 {
+  font-size: 16px;
+  color: #525050;
+}
+
+.select_train {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 10px 0 10px 0;
+  padding: 10px;
+  background-color: white;
+  border-radius: 5px;
+}
+
+.select_train label {
+  font-size: 12px;
+  color: lightslategray;
+  padding-bottom: 10px;
+}
+
+.select_train input {
+  border: none;
+  outline: none;
+}
+
+.select_train input::placeholder {
+  font-size: 16px;
+  color: black;
+}
+
+.information_btn button {
+  width: 100%;
+  padding: 10px 0;
+  border: none;
+  background-color: #717cd8;
+  border-radius: 3px;
+  margin-top: 10px;
+  color: whitesmoke;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s all ease;
+}
+
+.info_body_right {
+  text-align: center;
+  padding: 50px;
+  background-color: #f1f1fb;
+  border-radius: 10px;
+}
+
+/* ============================================INFORMATION PAGE CSS END HERE=========================================== */
+/* ==================================================================================================================== */
+/* ==================================================================================================================== */
+/* ==================================================================================================================== */
+
+/* ============================================== CONTACTUS PAGE CSS START HERE ================================== */
+/* ==================================================================================================================== */
+/* ==================================================================================================================== */
+
+#contact_body {
+  margin: 80px 0;
+}
+
+.contactus_info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  width: 50%;
+  margin: 30px auto;
+  padding: 25px;
+  background-color: whitesmoke;
+  border-radius: 10px;
+}
+
+.contact_first_info p {
+  font-size: 14px;
+  color: #afabab;
+}
+
+.service {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #c0d2e4;
+}
+
+.service p {
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.service span {
+  color: #f39c12;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.contactus_info_second,
+.refund_cancellation,
+.tecnical_support {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  width: 50%;
+  margin: 30px auto;
+  /* padding: 25px; */
+  background-color: whitesmoke;
+  border-radius: 10px;
+}
+
+.refund_cancellation,
+.tecnical_support {
+  row-gap: 10px;
+}
+
+.contactus_info_second_heading,
+.refund_cancellation_heading,
+.refund_notice,
+.support_heading {
+  border-bottom: 1px solid #c0d2e4;
+  padding: 20px;
+}
+.contactus_info_second_heading p,
+.refund_heading p {
+  font-size: 14px;
+  color: #afabab;
+}
+
+.contactus_info_second_paragraph,
+.for_refund {
+  padding: 20px;
+}
+
+.for_refund {
+  padding-top: 0;
+}
+
+.for_refund p,
+.heading_info p {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  padding-bottom: 10px;
+}
+
+.heading_info p {
+  padding-bottom: 0;
+}
+
+.contactus_info_second_paragraph p {
+  padding-bottom: 20px;
+}
+
+.send_mail {
+  padding-bottom: 20px;
+  border-bottom: 1px solid #c0d2e4;
+}
+
+.mail_info,
+.tech_support {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.tech_support {
+  padding: 20px;
+}
+
+.tech_support p {
+  font-weight: 600;
+}
+
+.mail_info {
+  font-size: 16px;
+  font-weight: 600;
+}
+.mail_info span,
+.tech_support span {
+  color: #ca8009;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.attach_docu {
+  padding-top: 10px;
+}
+
+.docu_info {
+  font-size: 14px;
+  color: black;
+}
+
+.docu_info ol li,
+.for_refund ol li {
+  color: #6d6a6a;
+  list-style-position: inside;
+  padding-left: 30px;
+  font-size: 15px;
+}
+
+.helpline_info {
+  padding: 0 20px 20px 20px;
+}
+
+.terms {
+  padding: 30px 20px 20px 20px;
+}
+.terms p:first-child {
+  padding-bottom: 20px;
+}
+.terms p a {
+  font-weight: 700;
+  font-size: 18px;
+  color: #ca8009;
+  text-decoration: underline;
+}
+
+/* ==================================== EVERYTHING IS COMPLETED ALHAMDULILLAH========================================== */
